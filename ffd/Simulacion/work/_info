@@ -1,0 +1,76 @@
+m255
+K3
+13
+cModel Technology
+dC:\altera\13.1
+Effd
+Z0 w1757271338
+Z1 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z2 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z3 dC:\Users\HP VICTUS\Documents\2 Sistemas Embebidos\4 Bimestre\codigos\ffd\Simulacion
+Z4 8C:/Users/HP VICTUS/Documents/2 Sistemas Embebidos/4 Bimestre/codigos/ffd/Fuentes/ffd.vhd
+Z5 FC:/Users/HP VICTUS/Documents/2 Sistemas Embebidos/4 Bimestre/codigos/ffd/Fuentes/ffd.vhd
+l0
+L5
+VHnnJObk4>ONIFcN^cIgT42
+Z6 OV;C;10.1d;51
+32
+Z7 !s108 1757271451.707000
+Z8 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/HP VICTUS/Documents/2 Sistemas Embebidos/4 Bimestre/codigos/ffd/Fuentes/ffd.vhd|
+Z9 !s107 C:/Users/HP VICTUS/Documents/2 Sistemas Embebidos/4 Bimestre/codigos/ffd/Fuentes/ffd.vhd|
+Z10 o-work work -2002 -explicit -O0
+Z11 tExplicit 1
+!s100 Z=8BA;;3FzgWm2[ZNZLiI1
+!i10b 1
+Affd_arq
+R1
+R2
+Z12 DEx4 work 3 ffd 0 22 HnnJObk4>ONIFcN^cIgT42
+l18
+L16
+VkAB?K44dRg]e6KBn[lA?`3
+!s100 7OdaA>VE7fOS`;M9_O[lC0
+R6
+32
+R7
+R8
+R9
+R10
+R11
+!i10b 1
+Effd_tb
+Z13 w1757271446
+R1
+R2
+R3
+Z14 8C:/Users/HP VICTUS/Documents/2 Sistemas Embebidos/4 Bimestre/codigos/ffd/Fuentes/ffd_tb.vhd
+Z15 FC:/Users/HP VICTUS/Documents/2 Sistemas Embebidos/4 Bimestre/codigos/ffd/Fuentes/ffd_tb.vhd
+l0
+L5
+VVT;:=E7_WZT?UdP0Nj^;60
+!s100 5=fRRJ_9PT0I_`3mX=L_b1
+R6
+32
+!i10b 1
+Z16 !s108 1757271451.777000
+Z17 !s90 -reportprogress|300|-work|work|-2002|-explicit|C:/Users/HP VICTUS/Documents/2 Sistemas Embebidos/4 Bimestre/codigos/ffd/Fuentes/ffd_tb.vhd|
+Z18 !s107 C:/Users/HP VICTUS/Documents/2 Sistemas Embebidos/4 Bimestre/codigos/ffd/Fuentes/ffd_tb.vhd|
+R10
+R11
+Affd_tb_arq
+R12
+R1
+R2
+Z19 DEx4 work 6 ffd_tb 0 22 VT;:=E7_WZT?UdP0Nj^;60
+l16
+L9
+Z20 V]hXg3l=Y^?HGkBGT9jlRA3
+Z21 !s100 MJak_BdD<WlWIM3@GDVGV0
+R6
+32
+!i10b 1
+R16
+R17
+R18
+R10
+R11
